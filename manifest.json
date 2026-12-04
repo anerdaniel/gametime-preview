@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#29190F",
     "theme_color": "#5D3A1A",
-    "description": "Classic 2D board games \u2014 backgammon, sudoku, chess and mahjong.",
+    "description": "Classic 2D board games \u2014 backgammon, chess, durak, sudoku and mahjong.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
