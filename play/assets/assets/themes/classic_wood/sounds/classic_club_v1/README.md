@@ -1,6 +1,6 @@
 # Board-games app - FULL sound set (stage 2)
 
-Classic club style (wood, brass, ivory, felt, soft piano/jazz). 56 sounds = 12 approved stage-1 sounds (copied byte-for-byte from `../samples/`) + 44 new stage-2 sounds. All are original synthesis (see `../LICENSES.md`).
+Classic club style (wood, brass, ivory, felt, soft piano/jazz). 41 sounds = 12 approved stage-1 sounds (copied byte-for-byte from `../samples/`) + 29 new stage-2 sounds. All are original synthesis (see `../LICENSES.md`).
 
 ## Contents
 | Path | What |
@@ -9,13 +9,13 @@ Classic club style (wood, brass, ivory, felt, soft piano/jazz). 56 sounds = 12 a
 | `m4a/*.m4a` (56) | AAC-LC 128 kb/s mono / 192 kb/s stereo, faststart - recommended on iOS |
 | `sound_events.json` | event_id -> file base, ogg/m4a path, category, game, volume, loop, overlap, throttle_ms, duration, channels |
 | `analysis.json` | per file: duration, sample/true peak, momentary-max + integrated LUFS, DC, edges, centroid, limiter GR, encoded OGG/M4A true peak, size; loop seam check for loops |
-| `full_preview.mp4` / `.srt` | all 56 sounds grouped by category (UI, Backgammon, Chess, Sudoku, Mahjong, Game result, Music excerpts), Hebrew + English captions burned in; H.264 High@4.0 yuv420p + AAC 192k, 1280x720, faststart |
+| `full_preview.mp4` / `.srt` | all 41 sounds grouped by category (UI, Backgammon, Chess, Game result, Music excerpts), Hebrew + English captions burned in; H.264 High@4.0 yuv420p + AAC 192k, 1280x720, faststart |
 | `../src/` | `dsp.py`, `sfx.py`, `music.py`, `build.py` (stage 1); `sfx2.py`, `music2.py`, `build_final.py`, `preview_full.py`, `readme_final.py` (stage 2); `masters/*.wav` (float32 masters, all 56) |
 
 Rebuild: `cd sound/src && python build_final.py && python preview_full.py && python readme_final.py` (venv: `requirements.txt`).
 
 ## Format and loudness (same rules as stage 1)
-- 44.1 kHz. SFX mono except `sd_puzzle_complete`, `sd_mistake_limit`, `mj_board_cleared` (stereo); music stereo.
+- 44.1 kHz. SFX mono; music stereo.
 - SFX: normalized to **-16 LUFS momentary-max** (400 ms BS.1770), true-peak limited to -1.5 dBTP with at most 4 dB gain reduction; after encoding every OGG/M4A is decoded and re-trimmed if its true peak exceeds -1.0 dBTP. Result: every encoded file is <= -1.0 dBTP.
 - Very short transients (< 0.3 s ticks/clicks) can't reach -16 LUFS M without crushing the attack, so they sit at -17.5 to -20.5 LUFS M (list: `analysis.json`, momentary_max_lufs).
 - Music: `music_menu_loop` -20 LUFS I (approved), **`music_ingame_loop` -22 LUFS I** (calmer, 60 BPM, 64.0 s = 16 bars, circularly rendered so the seam is seamless), `music_victory_sting` -20 LUFS I, 11.5 s.
@@ -61,21 +61,6 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 | `ch_castling` | chess | chess | castling move (king + rook) | 0.54 s | no | 0.85 | no | 300 ms | -16.04 M | -1.54 | 2 |
 | `ch_promotion` | chess | chess | pawn promoted | 1.40 s | no | 0.90 | no | 500 ms | -16.0 M | -5.34 | 2 |
 | `ch_draw` | chess | chess | draw or stalemate result | 1.79 s | no | 0.90 | no | 2000 ms | -16.0 M | -6.39 | 2 |
-| `sd_digit_tap` | sudoku | sudoku | digit entered in a cell | 0.24 s | no | 0.70 | yes | 40 ms | -19.92 M | -1.54 | 1 (approved) |
-| `sd_note_mark` | sudoku | sudoku | pencil note added/removed | 0.18 s | no | 0.60 | yes | 50 ms | -20.47 M | -1.54 | 2 |
-| `sd_erase` | sudoku | sudoku | erase tool used | 0.35 s | no | 0.70 | no | 120 ms | -16.46 M | -1.54 | 2 |
-| `sd_hint` | sudoku | sudoku | hint revealed | 1.10 s | no | 0.80 | no | 500 ms | -16.0 M | -6.11 | 2 |
-| `sd_unit_complete` | sudoku | sudoku | row, column or box completed | 1.20 s | no | 0.75 | yes | 150 ms | -16.0 M | -5.61 | 2 |
-| `sd_puzzle_complete` | sudoku | sudoku | sudoku solved (short win) | 2.20 s | no | 1.00 | no | 2000 ms | -16.0 M | -7.86 | 2 |
-| `sd_mistake_limit` | sudoku | sudoku | last heart lost | 2.08 s | no | 1.00 | no | 2000 ms | -16.0 M | -8.16 | 2 |
-| `mj_tile_select` | mahjong | mahjong | tile selected | 0.20 s | no | 0.75 | yes | 50 ms | -19.87 M | -1.54 | 2 |
-| `mj_tile_deselect` | mahjong | mahjong | tile deselected | 0.17 s | no | 0.65 | yes | 50 ms | -19.39 M | -1.54 | 2 |
-| `mj_match` | mahjong | mahjong | pair matched and removed | 0.90 s | no | 0.85 | yes | 120 ms | -16.0 M | -1.5 | 2 |
-| `mj_no_match` | mahjong | mahjong | second tile does not match | 0.37 s | no | 0.75 | no | 200 ms | -19.41 M | -1.54 | 2 |
-| `mj_shuffle` | mahjong | mahjong | board shuffled | 1.13 s | no | 0.80 | no | 1000 ms | -16.12 M | -1.54 | 2 |
-| `mj_hint` | mahjong | mahjong | hint highlights a pair | 0.90 s | no | 0.80 | no | 500 ms | -16.0 M | -4.84 | 2 |
-| `mj_board_cleared` | mahjong | mahjong | all tiles cleared (win) | 2.80 s | no | 1.00 | no | 2000 ms | -16.0 M | -7.42 | 2 |
-| `mj_no_moves_left` | mahjong | mahjong | no matching pairs remain (offer shuffle) | 1.09 s | no | 0.85 | no | 2000 ms | -16.0 M | -2.85 | 2 |
 | `game_win` | game | all | result screen - player won (all games) | 3.38 s | no | 1.00 | no | 3000 ms | -16.0 M | -6.72 | 1 (approved) |
 | `game_lose` | game | all | result screen - player lost (all games) | 3.29 s | no | 1.00 | no | 3000 ms | -16.0 M | -9.08 | 1 (approved) |
 | `music_menu_loop` | music | menus | home + menus, loop forever | 72.00 s | yes | 0.50 | no | - | -20.0 I | -5.25 | 1 (approved) |
@@ -83,12 +68,12 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 | `music_victory_sting` | music | all | result screen after a win (after game_win, or instead of it) | 11.50 s | no | 0.70 | no | - | -20.0 I | -4.88 | 2 |
 
 ## Integration notes
-- Ducking: while `game_win`, `game_lose`, `music_victory_sting`, `ch_checkmate`, `sd_puzzle_complete`, `mj_board_cleared`, `sd_mistake_limit` or `mj_no_moves_left` play, duck music by about -8 dB (300 ms in, 800 ms out).
+- Ducking: while `game_win`, `game_lose`, `music_victory_sting`, `ch_checkmate` play, duck music by about -8 dB (300 ms in, 800 ms out).
 - `music_victory_sting` is meant to replace the in-game loop on the win screen (stop the loop with a 0.5 s fade, then play the sting once), and can follow `game_win`.
 - Use `music_ingame_loop` during play and `music_menu_loop` in menus; crossfade 1.5 s between them.
 - Loops: OGG is sample-exact (64.000 s / 72.000 s). AAC has encoder priming/padding (~5 ms) that some players don't trim. On iOS use AVAudioPlayer `numberOfLoops = -1` with the M4A, or the OGG via a Vorbis-capable plugin if a click is audible.
 - `ui_timer_low_tick`: play once per second for the last 10 s; it is not a loop.
-- Random pitch ±3 % on `bg_checker_place`, `bg_checker_pickup`, `ch_move`, `ch_piece_pickup`, `mj_tile_select`, `sd_digit_tap`, `sd_note_mark` avoids machine-gun repetition.
+- Random pitch ±3 % on `bg_checker_place`, `bg_checker_pickup`, `ch_move`, `ch_piece_pickup` avoids machine-gun repetition.
 
 ## Durak (added 24.11.2026, Kenney CC0 - see `LICENSES.md`)
 | File | Category | Game | Trigger | Duration | Volume | Overlap | Throttle |
