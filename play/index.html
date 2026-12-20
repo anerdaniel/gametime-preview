@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="background-color:#091811">
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -14,7 +14,7 @@
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="/gametime-preview/play/">
+  <base href="/play/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -48,7 +48,7 @@
   <title>GAME TIME</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    html, body { height: 100%; height: 100dvh; margin: 0; padding: 0; overflow: hidden; background-color: #1D4A34; }
+    html, body { height: 100%; height: 100dvh; margin: 0; padding: 0; overflow: hidden; background-color: #091811; }
     #gt-splash {
       position: fixed; inset: 0; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 14px;
@@ -61,9 +61,10 @@
     #gt-splash .l { font-size: 15px; opacity: .8; }
   </style>
 </head>
-<body>
-  <!-- Loading screen in the browser's language (he / ar are right-to-left);
-       removed by the first Flutter frame. -->
+<body style="margin:0;background-color:#091811">
+  <!-- Loading screen in the browser's language (he / ar are right-to-left).
+       Flutter hides it with window.__gtHideBootSplash() after the Royal Crest
+       images are decoded and painted. A timer is the hang-proof fallback. -->
   <div id="gt-splash" role="status">
     <img src="splash/royal_crest_medallion.png" alt="" width="168" height="168">
     <img src="splash/gametime_logo_gold.png" alt="GAME TIME" height="32">
@@ -78,10 +79,15 @@
       root.dir = (code === 'he' || code === 'ar') ? 'rtl' : 'ltr';
       var label = document.getElementById('gt-splash-text');
       if (label) label.textContent = texts[code];
-      window.addEventListener('flutter-first-frame', function () {
+      var hidden = false;
+      window.__gtHideBootSplash = function () {
+        if (hidden) return;
+        hidden = true;
         var el = document.getElementById('gt-splash');
         if (el) el.remove();
-      });
+      };
+      // Never leave the overlay up if Flutter fails to signal.
+      setTimeout(window.__gtHideBootSplash, 8000);
     })();
   </script>
   <!--
@@ -92,6 +98,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=1438f3b0-12201227" async></script>
+  <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
