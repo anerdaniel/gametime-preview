@@ -19,7 +19,7 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Classic 2D board games — backgammon, chess, durak and nardy.">
-  <meta name="theme-color" content="#5D3A1A">
+  <meta name="theme-color" content="#1D4A34">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -33,11 +33,12 @@
   -->
   <!-- On: the app covers the whole screen (notch, rounded corners, home
        indicator); screens keep their content clear with SafeArea. -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="GAME TIME">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 
@@ -47,15 +48,16 @@
   <title>GAME TIME</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    html, body { margin: 0; height: 100%; background: #29190F; }
+    html, body { height: 100%; height: 100dvh; margin: 0; padding: 0; overflow: hidden; background-color: #1D4A34; }
     #gt-splash {
       position: fixed; inset: 0; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 14px;
-      background: #29190F; color: #E9D9B8; font-family: Georgia, serif;
+      background: radial-gradient(circle at 50% 38%, #1D4A34, #0A261A 70%);
+      color: #F0D27A; font-family: Georgia, serif;
       padding: env(safe-area-inset-top) env(safe-area-inset-right)
         env(safe-area-inset-bottom) env(safe-area-inset-left);
     }
-    #gt-splash .t { font-size: 28px; letter-spacing: 3px; font-weight: 700; }
+    #gt-splash .t { font-size: 28px; letter-spacing: 3px; font-weight: 700; color: #F0D27A; }
     #gt-splash .l { font-size: 15px; opacity: .8; }
   </style>
 </head>
@@ -89,6 +91,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=a36a6fc-12200254" async></script>
+  <script src="flutter_bootstrap.js?v=a76b564-12200415" async></script>
 </body>
 </html>
