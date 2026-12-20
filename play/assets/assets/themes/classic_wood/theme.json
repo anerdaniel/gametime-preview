@@ -283,10 +283,10 @@
       "shared.coin_back.pressed": "shared/png/coin_back_pressed.png",
       "shared.coin_back.disabled": "shared/png/coin_back_disabled.png",
       "home.ornament_side_strip": "home/png/ornament_side_strip.png",
-      "home.art.backgammon": "home/png/art_backgammon.webp",
-      "home.art.nardy": "home/png/art_backgammon.webp",
-      "home.art.chess": "home/png/art_chess_king.webp",
-      "home.art.durak": "home/png/art_durak.png",
+      "home.art.backgammon": "home/png/art_v9_backgammon.webp",
+      "home.art.nardy": "home/png/art_v9_nardy.webp",
+      "home.art.chess": "home/png/art_v9_chess.webp",
+      "home.art.durak": "home/png/art_v9_durak.webp",
       "shared.panel_tray": "shared/png/panel_tray_9slice.png"
     }
   },
