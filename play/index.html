@@ -52,35 +52,124 @@
     #gt-splash {
       position: fixed; inset: 0; z-index: 2147483647;
       display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 14px;
-      background: radial-gradient(circle at 50% 38%, #1D4A34, #0A261A 70%);
-      color: #F0D27A; font-family: Georgia, serif;
-      padding: env(safe-area-inset-top) env(safe-area-inset-right)
-        env(safe-area-inset-bottom) env(safe-area-inset-left);
+      background:
+        radial-gradient(ellipse at 50% 40%, #1D4A34 0%, #0A261A 70%, #091811 100%);
+      color: #E6D3A3;
+      font-family: Heebo, "Segoe UI", sans-serif;
+      padding: max(env(safe-area-inset-top), 16px) 24px
+        max(env(safe-area-inset-bottom), 20px);
+      box-sizing: border-box;
     }
-    #gt-splash .t { font-size: 28px; letter-spacing: 3px; font-weight: 700; color: #F0D27A; }
-    #gt-splash .l { font-size: 15px; opacity: .8; }
+    #gt-splash .stars {
+      position: absolute; inset: 0; pointer-events: none;
+      background-image:
+        radial-gradient(1.4px 1.4px at 12% 18%, rgba(230,211,163,.85), transparent 60%),
+        radial-gradient(1.2px 1.2px at 28% 42%, rgba(230,211,163,.55), transparent 60%),
+        radial-gradient(1.6px 1.6px at 46% 14%, rgba(230,211,163,.7), transparent 60%),
+        radial-gradient(1.1px 1.1px at 63% 33%, rgba(230,211,163,.5), transparent 60%),
+        radial-gradient(1.5px 1.5px at 81% 22%, rgba(230,211,163,.8), transparent 60%),
+        radial-gradient(1.2px 1.2px at 18% 68%, rgba(230,211,163,.45), transparent 60%),
+        radial-gradient(1.3px 1.3px at 37% 81%, rgba(230,211,163,.6), transparent 60%),
+        radial-gradient(1.1px 1.1px at 72% 74%, rgba(230,211,163,.5), transparent 60%),
+        radial-gradient(1.4px 1.4px at 88% 61%, rgba(230,211,163,.7), transparent 60%),
+        radial-gradient(28px 28px at 22% 30%, rgba(46,120,84,.12), transparent 70%),
+        radial-gradient(34px 34px at 74% 58%, rgba(212,175,55,.10), transparent 70%);
+    }
+    #gt-splash .col {
+      position: relative; z-index: 1;
+      flex: 1; display: flex; flex-direction: column; align-items: center;
+      min-height: 0;
+    }
+    #gt-splash .sp3 { flex: 3 1 0; }
+    #gt-splash .sp4 { flex: 4 1 0; }
+    #gt-splash .crest {
+      position: relative; width: 220px; height: 220px;
+    }
+    #gt-splash .rings {
+      position: absolute; inset: 0; width: 220px; height: 220px;
+      animation: gt-orbit 8s linear infinite;
+    }
+    #gt-splash .medal {
+      position: absolute; left: 50%; top: 50%;
+      width: 176px; height: 176px; margin: -88px 0 0 -88px;
+    }
+    #gt-splash .title { height: 36px; width: 260px; object-fit: contain; margin-top: 28px; }
+    #gt-splash .div { height: 14px; margin-top: 10px; }
+    #gt-splash .bar {
+      width: 260px; height: 16px; border-radius: 99px;
+      background: #0C2418; border: 1.4px solid #E6D3A3; box-sizing: border-box;
+      position: relative; overflow: hidden;
+    }
+    #gt-splash .fill {
+      position: absolute; left: 2px; top: 2px; bottom: 2px; width: 0;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #C9A227, #FFF1B8, #E0B84A);
+    }
+    #gt-splash .lbl {
+      margin-top: 10px; font-size: 14px; font-weight: 600; color: #E6D3A3;
+      text-align: center;
+    }
+    @media (max-height: 619px) {
+      #gt-splash .crest, #gt-splash .rings { width: 168px; height: 168px; }
+      #gt-splash .medal { width: 132px; height: 132px; margin: -66px 0 0 -66px; }
+      #gt-splash .title { height: 28px; width: 200px; margin-top: 16px; }
+    }
+    @keyframes gt-orbit { to { transform: rotate(360deg); } }
   </style>
 </head>
 <body style="margin:0;background-color:#091811">
-  <!-- Loading screen in the browser's language (he / ar are right-to-left).
-       Flutter hides it with window.__gtHideBootSplash() after the Royal Crest
-       images are decoded and painted. A timer is the hang-proof fallback. -->
+  <!-- Unified Royal Crest loading screen. Flutter hides it with
+       window.__gtHideBootSplash() after the same splash is painted underneath. -->
   <div id="gt-splash" role="status">
-    <img src="splash/royal_crest_medallion.png" alt="" width="168" height="168">
-    <img src="splash/gametime_logo_gold.png" alt="GAME TIME" height="32">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="col">
+      <div class="sp3"></div>
+      <div class="crest">
+        <img class="rings" src="splash/splash_orbit_rings.png" alt="">
+        <img class="medal" src="splash/royal_crest_medallion.png" alt="">
+      </div>
+      <img class="title" src="splash/gametime_logo_gold.png" alt="GAME TIME">
+      <img class="div" src="splash/gold_diamond_divider.png" alt="">
+      <div class="sp4"></div>
+      <div class="bar" aria-hidden="true"><div class="fill" id="gt-splash-fill"></div></div>
+      <div class="lbl" id="gt-splash-text">Loading... 0%</div>
+    </div>
   </div>
   <script>
     (function () {
-      var texts = { he: 'טוען…', ar: 'جارٍ التحميل…', ru: 'Загрузка…', es: 'Cargando…', en: 'Loading…' };
+      var words = {
+        he: 'טוען...', ar: 'جارٍ التحميل...', ru: 'Загрузка...',
+        es: 'Cargando...', en: 'Loading...'
+      };
       var code = ((navigator.language || 'en').split('-')[0] || 'en').toLowerCase();
-      if (!texts[code]) code = 'en';
+      if (!words[code]) code = 'en';
       var root = document.documentElement;
       root.lang = code;
       root.dir = (code === 'he' || code === 'ar') ? 'rtl' : 'ltr';
       var label = document.getElementById('gt-splash-text');
-      if (label) label.textContent = texts[code];
+      var fill = document.getElementById('gt-splash-fill');
+      var progress = 0;
       var hidden = false;
+      var started = performance.now();
+      function paint() {
+        var pct = Math.round(progress * 100);
+        if (fill) fill.style.width = 'calc((100% - 4px) * ' + progress + ')';
+        if (!label) return;
+        label.textContent = (code === 'he' || code === 'ar')
+          ? (pct + '% ' + words[code])
+          : (words[code] + ' ' + pct + '%');
+      }
+      function tick(now) {
+        if (hidden) return;
+        var t = Math.min(1, (now - started) / 3200);
+        var eased = 1 - Math.pow(1 - t, 3);
+        progress = 0.75 * eased;
+        paint();
+        if (t < 1) requestAnimationFrame(tick);
+      }
+      paint();
+      requestAnimationFrame(tick);
+      window.__gtGetBootSplashProgress = function () { return progress; };
       window.__gtHideBootSplash = function () {
         if (hidden) return;
         hidden = true;
