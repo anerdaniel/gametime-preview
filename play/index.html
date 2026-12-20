@@ -65,8 +65,8 @@
   <!-- Loading screen in the browser's language (he / ar are right-to-left);
        removed by the first Flutter frame. -->
   <div id="gt-splash" role="status">
-    <div class="t">GAME TIME</div>
-    <div class="l" id="gt-splash-text">Loading…</div>
+    <img src="splash/royal_crest_medallion.png" alt="" width="168" height="168">
+    <img src="splash/gametime_logo_gold.png" alt="GAME TIME" height="32">
   </div>
   <script>
     (function () {
@@ -76,7 +76,8 @@
       var root = document.documentElement;
       root.lang = code;
       root.dir = (code === 'he' || code === 'ar') ? 'rtl' : 'ltr';
-      document.getElementById('gt-splash-text').textContent = texts[code];
+      var label = document.getElementById('gt-splash-text');
+      if (label) label.textContent = texts[code];
       window.addEventListener('flutter-first-frame', function () {
         var el = document.getElementById('gt-splash');
         if (el) el.remove();
@@ -91,6 +92,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=a76b564-12200415" async></script>
+  <script src="flutter_bootstrap.js?v=77d3582a-12200632" async></script>
 </body>
 </html>
