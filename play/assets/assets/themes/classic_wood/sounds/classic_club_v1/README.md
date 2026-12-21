@@ -63,7 +63,7 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 | `ch_draw` | chess | chess | draw or stalemate result | 1.79 s | no | 0.90 | no | 2000 ms | -16.0 M | -6.39 | 2 |
 | `game_win` | game | all | result screen - player won (all games) | 3.38 s | no | 1.00 | no | 3000 ms | -16.0 M | -6.72 | 1 (approved) |
 | `game_lose` | game | all | result screen - player lost (all games) | 3.29 s | no | 1.00 | no | 3000 ms | -16.0 M | -9.08 | 1 (approved) |
-| `music_menu_loop` | music | menus | home + menus, loop forever | 72.00 s | yes | 0.50 | no | - | -20.0 I | -5.25 | 1 (approved) |
+| `music_menu_loop` | music | menus | home + menus, loop forever | 41.74 s | yes | 0.50 | no | - | -20.0 I | -5.25 | 1 (approved) |
 | `music_ingame_loop` | music | all | during play (all games), loop forever | 64.00 s | yes | 0.40 | no | - | -22.0 I | -11.23 | 2 |
 | `music_victory_sting` | music | all | result screen after a win (after game_win, or instead of it) | 11.50 s | no | 0.70 | no | - | -20.0 I | -4.88 | 2 |
 
@@ -71,7 +71,7 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 - Ducking: while `game_win`, `game_lose`, `music_victory_sting`, `ch_checkmate` play, duck music by about -8 dB (300 ms in, 800 ms out).
 - `music_victory_sting` is meant to replace the in-game loop on the win screen (stop the loop with a 0.5 s fade, then play the sting once), and can follow `game_win`.
 - Use `music_ingame_loop` during play and `music_menu_loop` in menus; crossfade 1.5 s between them.
-- Loops: OGG is sample-exact (64.000 s / 72.000 s). AAC has encoder priming/padding (~5 ms) that some players don't trim. On iOS use AVAudioPlayer `numberOfLoops = -1` with the M4A, or the OGG via a Vorbis-capable plugin if a click is audible.
+- Loops: OGG is sample-exact (64.000 s / 41.740 s). AAC has encoder priming/padding (~5 ms) that some players don't trim. On iOS use AVAudioPlayer `numberOfLoops = -1` with the M4A, or the OGG via a Vorbis-capable plugin if a click is audible.
 - `ui_timer_low_tick`: play once per second for the last 10 s; it is not a loop.
 - Random pitch ±3 % on `bg_checker_place`, `bg_checker_pickup`, `ch_move`, `ch_piece_pickup` avoids machine-gun repetition.
 
