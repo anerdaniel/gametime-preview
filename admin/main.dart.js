@@ -109487,7 +109487,8 @@ n=A.eh(k,A.ER("assets/preview/narde_v4/btn_resign.svg",B.fP,k,k,k),100,k,980,k,2
 m=g?A.kY("assets/preview/narde_v4/narde_v4_damascene_09_board.webp",k,B.ki,B.fP,!1,k,B.Th,k):A.ER("assets/preview/narde_v4/narde_v3_board_empty.svg",B.fP,k,B.Th,k)
 r=A.a([i,s,q,p,o,n,A.eh(k,m,h.d,k,h.a,k,h.b,h.c)],r)
 B.c.D(r,l.aDc(h))
-r.push(A.eh(k,A.ER("assets/preview/narde_v4/btn_roll_dice.svg",B.fP,k,k,k),140,k,689,k,1330,412))
+i=g?1442:1332
+r.push(A.eh(k,A.ER("assets/preview/narde_v4/btn_roll_dice.svg",B.fP,k,k,k),140,k,689,k,i-2,412))
 r.push(l.a_V(28,2504,!0,!0,"You",j))
 r.push(l.O7(972,2526,"assets/preview/narde_v4/icon_quick_chat.svg",26,108))
 r.push(l.O7(1100,2526,"assets/preview/narde_v4/icon_emoji.svg",26,108))
