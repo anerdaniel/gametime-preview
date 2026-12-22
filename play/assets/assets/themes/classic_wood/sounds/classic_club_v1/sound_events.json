@@ -12,7 +12,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 60,
-   "duration_s": 0.338,
+   "duration_s": 0.24,
    "channels": 1
   },
   "ui_screen_transition": {
@@ -25,7 +25,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 300,
-   "duration_s": 0.62,
+   "duration_s": 0.45,
    "channels": 1
   },
   "bg_dice_roll": {
@@ -155,7 +155,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 120,
-   "duration_s": 0.299,
+   "duration_s": 0.182,
    "channels": 1
   },
   "ui_toggle_on": {
@@ -168,7 +168,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 80,
-   "duration_s": 0.449,
+   "duration_s": 0.186,
    "channels": 1
   },
   "ui_toggle_off": {
@@ -181,7 +181,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 80,
-   "duration_s": 0.449,
+   "duration_s": 0.374,
    "channels": 1
   },
   "ui_dialog_open": {
@@ -220,7 +220,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 100,
-   "duration_s": 0.278,
+   "duration_s": 0.121,
    "channels": 1
   },
   "ui_coin_reward": {
