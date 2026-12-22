@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="goldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1BE"/>
+      <stop offset="50%" stop-color="#F0CE72"/>
+      <stop offset="100%" stop-color="#C79A3E"/>
+    </linearGradient>
+    <linearGradient id="goldLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8AC4E"/>
+      <stop offset="100%" stop-color="#8A6220"/>
+    </linearGradient>
+    <linearGradient id="walnutRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A2E1C"/>
+      <stop offset="100%" stop-color="#1E110A"/>
+    </linearGradient>
+    <radialGradient id="ownGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5D061" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F5D061" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="90" cy="86" r="78" fill="url(#ownGlow)"/>
+  <ellipse cx="93" cy="144" rx="44" ry="12" fill="rgba(0,0,0,0.48)"/>
+  <polygon points="44,68 90,94 90,137 44,111" fill="url(#goldLeft)" stroke="#6B4A14" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="136,68 90,94 90,137 136,111" fill="url(#walnutRight)" stroke="#C9A24E" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="103" y1="92" x2="103" y2="124" stroke="#7A5536" stroke-width="1.1" opacity="0.38"/>
+  <line x1="113" y1="86" x2="113" y2="118" stroke="#7A5536" stroke-width="1.1" opacity="0.38"/>
+  <line x1="123" y1="81" x2="123" y2="113" stroke="#7A5536" stroke-width="1.1" opacity="0.38"/>
+  <polygon points="90,42 136,68 90,94 44,68" fill="url(#goldTop)" stroke="#FFF3C4" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="90,47.5 126,68 90,88.5 54,68" fill="none" stroke="#7A5518" stroke-width="1.6" opacity="0.72"/>
+  <text x="90" y="77" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="900" font-size="31" fill="#2A1A08" direction="ltr">16</text>
+</svg>

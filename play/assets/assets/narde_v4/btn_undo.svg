@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="88" viewBox="0 0 240 88">
+  <defs>
+    <linearGradient id="emBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A4D36"/>
+      <stop offset="100%" stop-color="#0E2F20"/>
+    </linearGradient>
+    <filter id="pillShadow" x="-15%" y="-25%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+  <g filter="url(#pillShadow)">
+    <rect x="12" y="10" width="216" height="64" rx="32" fill="url(#emBg)" stroke="#D9B46A" stroke-opacity="0.82" stroke-width="2.5"/>
+    <rect x="14" y="12" width="212" height="60" rx="30" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+  </g>
+  <!-- Crisp Undo icon (↩) with clean spacing on the right -->
+  <path d="M170 43 h14 c4.5 0 8 3.5 8 8 s-3.5 8 -8 8 h-10" fill="none" stroke="#F8F4E6" stroke-width="3.2" stroke-linecap="round"/>
+  <polyline points="175,37 168,43 175,49" fill="none" stroke="#F8F4E6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="102" y="51" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="24" fill="#F8F4E6" direction="rtl">בטל צעד</text>
+</svg>
