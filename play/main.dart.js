@@ -88804,87 +88804,86 @@ l=f.c
 l.toString
 k=t.p
 return A.aG(B.D,A.a([p,A.b0(e,A.dd(e,A.d1(new A.b4(new A.a8(e,e,q,c,e,B.Ht,B.t),B.I,new A.av(B.jB,A.cH(B.m,A.aC(A.a([B.bxy,B.rX,A.S(m,e,1,e,e,e,B.a0t,e,A.fI(A.bD(l).gbA())?B.Z:B.o,e,e)],k),B.n,e,B.k,B.C,o),B.l,B.ap),e),e),e,d),B.a9,!1,B.a1a,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,g,e,e,e,e,e,e,e,e,e,e),152,e,560,e,r,328),f.a8F(f.w,f.d,"assets/narde_v4/icon_quick_chat.svg",B.bkm,a0.guc(),new A.bjJ(f),28,144,904,r),f.a8F(f.x,f.e,"assets/narde_v4/icon_emoji.svg",B.bkD,a0.gua(),new A.bjK(f),28,144,1064,r)],k),B.A,B.F,e)},
-aiY(b2,b3,b4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7=this,a8=null,a9=a7.a,b0=a9.e,b1=A.cvZ(a9.c)
-a9=a7.a
-s=A.cw_(b2,a9.c,b1,a9.r)
-a9=t.p
-r=A.a([A.dh(0,b0===B.cY?A.cf(u.C,a8,a8,a8,!1,B.bo,B.bg,a8,!1,a8,B.a17,a8,a8):A.lt("assets/narde_v4/narde_v3_board_empty.svg",B.bg,a8,B.a17,a8,a8),a8,0),A.dh(0,A.c_F(a7.a.d,t.Ih),a8,0)],a9)
-b0=a7.a
-q=b0.c
+aiY(b1,b2,b3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6=this,a7=null,a8=a6.a,a9=a8.e,b0=A.cvZ(a8.c)
+a8=a6.a
+s=A.cw_(b1,a8.c,b0,a8.r)
+a8=t.p
+r=A.a([A.dh(0,a9===B.cY?A.cf(u.C,a7,a7,a7,!1,B.bo,B.bg,a7,!1,a7,B.a17,a7,a7):A.lt("assets/narde_v4/narde_v3_board_empty.svg",B.bg,a7,B.a17,a7,a7),a7,0),A.dh(0,A.c_F(a6.a.d,t.Ih),a7,0)],a8)
+a9=a6.a
+q=a9.c
 if(q.b&&!q.gT2()){p=q.a.a
-o=b0.k1
+o=a9.k1
 if(p<=1)p=o
-n=b4.fC(new A.f(618,1310))
-m=84*b4.gi2()
-b0=m/2
-q=A.al(16*b4.gi2())
-l=A.aN(B.cS,-1,6*b4.gi2())
+n=b3.fC(new A.f(618,1310))
+m=84*b3.gi2()
+a9=m/2
+q=A.al(16*b3.gi2())
+l=A.aN(B.cS,-1,6*b3.gi2())
 k=p>=10?44:46
-r.push(A.b0(a8,new A.ci(!0,new A.b4(new A.a8(a8,a8,l,q,B.xn,B.Hu,B.t),B.I,A.bi(A.S(""+p,a8,a8,a8,a8,a8,A.bO(a8,a8,B.fe,a8,a8,a8,a8,a8,"Heebo",a8,a8,k*b4.gi2(),a8,a8,B.H,a8,1,!0,a8,a8,a8,a8,a8,a8,a8,a8),a8,a8,a8,a8),a8,a8),B.a0W),a8),m,a8,n.a-b0,a8,n.b-b0,m))}j=A.cvY(b1)===B.mg
-i=b4.fC(B.TZ)
-h=432*b4.gdE()
-b0=j?150:100
-g=b0*b4.gdE()
-f=30*b4.gdE()
-b0=A.al(j?28*b4.gdE():999)
-q=A.aN(B.cS,-1,Math.max(1.5,3.5*b4.gdE()))
-l=20*b4.gdE()
-k=10*b4.gdE()
-e=a7.c
+r.push(A.b0(a7,new A.ci(!0,new A.b4(new A.a8(a7,a7,l,q,B.xn,B.Hu,B.t),B.I,A.bi(A.S(""+p,a7,a7,a7,a7,a7,A.bO(a7,a7,B.fe,a7,a7,a7,a7,a7,"Heebo",a7,a7,k*b3.gi2(),a7,a7,B.H,a7,1,!0,a7,a7,a7,a7,a7,a7,a7,a7),a7,a7,a7,a7),a7,a7),B.a0W),a7),m,a7,n.a-a9,a7,n.b-a9,m))}j=A.cvY(b0)===B.mg
+i=b3.fC(B.TZ)
+h=432*b3.gdE()
+a9=j?150:100
+g=a9*b3.gdE()
+f=30*b3.gdE()
+a9=A.al(j?28*b3.gdE():999)
+q=A.aN(B.cS,-1,Math.max(1.5,3.5*b3.gdE()))
+l=20*b3.gdE()
+k=10*b3.gdE()
+e=a6.c
 e.toString
 e=A.fI(A.bD(e).gbA())?B.Z:B.o
-d=A.a([],a9)
-if(!j)B.b.B(d,A.a([A.aS(a8,a8,B.l,a8,a8,new A.a8(B.uO,a8,A.aN(B.cS,-1,Math.max(1.2,3*b4.gdE())),a8,A.a([new A.bf(0,B.M,B.agy,B.p,Math.max(4,10*b4.gdE()))],t.V),a8,B.aC),a8,f,B.bll,a8,a8,a8,a8,f),new A.a_(12*b4.gdE(),a8,a8,a8)],a9))
+d=A.a([],a8)
+if(!j)B.b.B(d,A.a([A.aS(a7,a7,B.l,a7,a7,new A.a8(B.uO,a7,A.aN(B.cS,-1,Math.max(1.2,3*b3.gdE())),a7,A.a([new A.bf(0,B.M,B.agy,B.p,Math.max(4,10*b3.gdE()))],t.V),a7,B.aC),a7,f,B.bll,a7,a7,a7,a7,f),new A.a_(12*b3.gdE(),a7,a7,a7)],a8))
 c=j?2:1
 b=j?B.P:B.aV
-a=a7.c
+a=a6.c
 a.toString
 a=A.fI(A.bD(a).gbA())?B.Z:B.o
 a0=j?44:46
-d.push(A.S(s,a8,c,a8,a8,a8,A.bO(a8,a8,B.v0,a8,a8,a8,a8,a8,a8,a8,a8,a0*b4.gdE(),a8,a8,B.H,a8,1.05,!0,a8,a8,a8,a8,a8,a8,a8,a8),b,a,a8,a8))
-r.push(A.b0(a8,new A.ci(!0,A.b2(a8,new A.b4(new A.a8(a8,a8,q,b0,a8,B.Hz,B.t),B.I,new A.av(new A.ac(l,k,l,k),A.bi(A.cH(B.m,A.aC(d,B.n,a8,B.k,B.C,e),B.l,B.ap),a8,a8),a8),B.blm),!1,a8,a8,a8,!1,a8,!1,a8,a8,a8,a8,a8,a8,a8,a8,a8,B.a19,s,!0,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8),a8),g,a8,i.a-h/2,a8,i.b-g/2,h))
-b0=a7.a
-q=b0.c
-if(q.gBL()&&b0.CW!=null){n=b4.fC(B.U1)
-h=269*b4.gdE()
-g=84*b4.gdE()
+d.push(A.S(s,a7,c,a7,a7,a7,A.bO(a7,a7,B.v0,a7,a7,a7,a7,a7,a7,a7,a7,a0*b3.gdE(),a7,a7,B.H,a7,1.05,!0,a7,a7,a7,a7,a7,a7,a7,a7),b,a,a7,a7))
+r.push(A.b0(a7,new A.ci(!0,A.b2(a7,new A.b4(new A.a8(a7,a7,q,a9,a7,B.Hz,B.t),B.I,new A.av(new A.ac(l,k,l,k),A.bi(A.cH(B.m,A.aC(d,B.n,a7,B.k,B.C,e),B.l,B.ap),a7,a7),a7),B.blm),!1,a7,a7,a7,!1,a7,!1,a7,a7,a7,a7,a7,a7,a7,a7,a7,B.a19,s,!0,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7),a7),g,a7,i.a-h/2,a7,i.b-g/2,h))
+a9=a6.a
+q=a9.c
+if(q.gBL()&&a9.CW!=null){n=b3.fC(B.U1)
+h=269*b3.gdE()
+g=84*b3.gdE()
 a1=q.gKs()&&q.CW!=null||q.r.d!=null
-b0=q.r.d
-a2=(b0==null?a8:b0.a===b0.b)===!0?4:2
-a3=84*b4.gdE()
-a4=b4.fC(B.U1).b-a3/2
-if(a1&&b4.a.b<560){b0=b4.b
-p=A.lG(b0,a2)*b4.gdE()
-b0=b4.fC(new A.f(0,A.a6B(b0,!1)))
-a5=Math.min(b0.b,b4.fC(new A.f(0,1448)).b-p*0.72-8)-p/2-6
-if(a4+a3>a5)a4=a5-a3}b0=b4.a
-q=b0.b
+a9=q.r.d
+a2=(a9==null?a7:a9.a===a9.b)===!0?4:2
+a3=84*b3.gdE()
+a4=b3.fC(B.U1).b-a3/2
+if(a1){a9=b3.b
+p=A.lG(a9,a2)*b3.gdE()
+a9=b3.fC(new A.f(0,A.a6B(a9,!1)))
+a4=Math.min(a4,Math.min(a9.b,b3.fC(new A.f(0,1448)).b-p*0.72-8)-p/2-p*(Math.cos(0.09)+Math.sin(0.09)-1)/2-8-a3)}a9=b3.a
+q=a9.b
 a4=B.d.U(a4,0,Math.max(0,q-a3))
-b0=B.d.U(n.a,0,Math.max(0,b0.a-h))
+a9=B.d.U(n.a,0,Math.max(0,a9.a-h))
 q=B.d.U(a4,0,Math.max(0,q-g))
-l=a7.a.CW
+l=a6.a.CW
 k=A.al(42)
 e=A.aN(B.cS,-1,2.5)
-d=a7.c
+d=a6.c
 d.toString
 d=A.fI(A.bD(d).gbA())?B.Z:B.o
-r.push(A.b0(a8,A.cH(B.m,new A.a_(269,84,A.dd(a8,new A.b4(new A.a8(a8,a8,e,k,a8,B.Hw,B.t),B.I,new A.av(B.G3,A.cH(B.m,A.aC(A.a([B.bvk,B.a_A,A.S(b2.gu9(),a8,1,a8,a8,a8,B.a0t,a8,a8,a8,a8)],a9),B.n,a8,B.k,B.C,d),B.l,B.ap),a8),a8),B.a9,!1,B.a0X,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,l,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8),a8),B.l,B.bg),g,a8,b0,a8,q,h))}a9=a7.a
-b0=a9.c
-if(!b0.gT2())q=b0.f.gSL()&&b0.w!==B.b1
+r.push(A.b0(a7,A.cH(B.m,new A.a_(269,84,A.dd(a7,new A.b4(new A.a8(a7,a7,e,k,a7,B.Hw,B.t),B.I,new A.av(B.G3,A.cH(B.m,A.aC(A.a([B.bvk,B.a_A,A.S(b1.gu9(),a7,1,a7,a7,a7,B.a0t,a7,a7,a7,a7)],a8),B.n,a7,B.k,B.C,d),B.l,B.ap),a7),a7),B.a9,!1,B.a0X,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,l,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7),a7),B.l,B.bg),g,a7,a9,a7,q,h))}a8=a6.a
+a9=a8.c
+if(!a9.gT2())q=a9.f.gSL()&&a9.w!==B.b1
 else q=!0
-if(q){q=a9.CW
+if(q){q=a8.CW
 if(q==null)q=new A.bjG()
-r.push(A.bZE(!0,a8,b2,b3,a9.cx,q,b0))}B.b.B(r,a7.aT5(b4))
-n=b4.fC(new A.f((638+b4.b.f)/2,1512))
-a9=a7.a
-b0=a9.c
-if(b0.w===B.e9&&b0.c==null){q=b0.f
-a6=b0.r.c===q.r&&q.a!==B.cH&&!a9.fx}else a6=!1
-r.push(A.b0(a8,new A.ci(!a6,A.dd(B.dG,B.dQ,B.a9,!1,B.a0Y,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a6?a9.ax:a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8),a8),44,a8,n.a-22,a8,n.b-22,44))
-r.push(a7.aSK(b4,b2))
-a9=a7.aPQ()
-if(a9!=null)r.push(a9)
-return A.aG(B.D,r,B.l,B.aU,a8)},
+r.push(A.bZE(!0,a7,b1,b2,a8.cx,q,a9))}B.b.B(r,a6.aT5(b3))
+n=b3.fC(new A.f((638+b3.b.f)/2,1512))
+a8=a6.a
+a9=a8.c
+if(a9.w===B.e9&&a9.c==null){q=a9.f
+a5=a9.r.c===q.r&&q.a!==B.cH&&!a8.fx}else a5=!1
+r.push(A.b0(a7,new A.ci(!a5,A.dd(B.dG,B.dQ,B.a9,!1,B.a0Y,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a5?a8.ax:a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7),a7),44,a7,n.a-22,a7,n.b-22,44))
+r.push(a6.aSK(b3,b1))
+a8=a6.aPQ()
+if(a8!=null)r.push(a8)
+return A.aG(B.D,r,B.l,B.aU,a7)},
 aPQ(){var s,r=null,q=this.a.Q
 if(q==null||q.length===0)return r
 s=A.al(999)
