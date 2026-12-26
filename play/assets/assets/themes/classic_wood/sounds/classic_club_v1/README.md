@@ -25,15 +25,15 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 
 | File | Category | Game | Trigger | Duration | Loop | Volume | Overlap | Throttle | LUFS | dBTP | Stage |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `ui_button_brass` | ui | all | any primary button tap | 0.34 s | no | 0.80 | no | 60 ms | -17.87 M | -1.54 | 1 (approved) |
+| `ui_button_brass` | ui | all | any primary button tap | 0.17 s | no | 0.80 | no | 60 ms | -17.87 M | -1.54 | 1 (approved) |
 | `ui_screen_transition` | ui | all | screen push/pop transition | 0.62 s | no | 0.70 | no | 300 ms | -16.0 M | -2.83 | 1 (approved) |
 | `ui_error` | ui | all | generic error / invalid action | 0.55 s | no | 0.80 | no | 250 ms | -16.01 M | -1.54 | 1 (approved) |
 | `ui_level_unlock` | ui | all | new level / game unlocked | 1.80 s | no | 0.90 | no | 1000 ms | -16.32 M | -1.54 | 1 (approved) |
 | `ui_back` | ui | all | back button, close (X) | 0.30 s | no | 0.80 | no | 120 ms | -19.82 M | -1.55 | 2 |
-| `ui_toggle_on` | ui | all | switch turned on | 0.45 s | no | 0.80 | no | 80 ms | -19.32 M | -1.54 | 2 |
-| `ui_toggle_off` | ui | all | switch turned off | 0.45 s | no | 0.80 | no | 80 ms | -19.46 M | -1.54 | 2 |
-| `ui_dialog_open` | ui | all | modal/dialog appears (with motion start) | 0.69 s | no | 0.70 | no | 300 ms | -16.18 M | -1.54 | 2 |
-| `ui_dialog_close` | ui | all | modal/dialog dismissed | 0.50 s | no | 0.70 | no | 300 ms | -16.24 M | -1.54 | 2 |
+| `ui_toggle_on` | ui | all | switch turned on | 0.20 s | no | 0.80 | no | 80 ms | -19.32 M | -1.54 | 2 |
+| `ui_toggle_off` | ui | all | switch turned off | 0.20 s | no | 0.80 | no | 80 ms | -19.46 M | -1.54 | 2 |
+| `ui_dialog_open` | ui | all | modal/dialog appears (with motion start) | 0.32 s | no | 0.70 | no | 300 ms | -16.18 M | -1.54 | 2 |
+| `ui_dialog_close` | ui | all | modal/dialog dismissed | 0.26 s | no | 0.70 | no | 300 ms | -16.24 M | -1.54 | 2 |
 | `ui_tab_switch` | ui | all | tab / segmented control change | 0.28 s | no | 0.70 | no | 100 ms | -20.24 M | -1.54 | 2 |
 | `ui_coin_reward` | ui | all | coins added to balance | 1.00 s | no | 0.85 | yes | 250 ms | -16.0 M | -6.46 | 2 |
 | `ui_daily_reward_claim` | ui | all | daily reward collected | 2.18 s | no | 0.90 | no | 1000 ms | -16.0 M | -7.37 | 2 |
@@ -61,11 +61,11 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 | `ch_castling` | chess | chess | castling move (king + rook) | 0.54 s | no | 0.85 | no | 300 ms | -16.04 M | -1.54 | 2 |
 | `ch_promotion` | chess | chess | pawn promoted | 1.40 s | no | 0.90 | no | 500 ms | -16.0 M | -5.34 | 2 |
 | `ch_draw` | chess | chess | draw or stalemate result | 1.79 s | no | 0.90 | no | 2000 ms | -16.0 M | -6.39 | 2 |
-| `game_win` | game | all | result screen - player won (all games) | 3.38 s | no | 1.00 | no | 3000 ms | -16.0 M | -6.72 | 1 (approved) |
-| `game_lose` | game | all | result screen - player lost (all games) | 3.29 s | no | 1.00 | no | 3000 ms | -16.0 M | -9.08 | 1 (approved) |
+| `game_win` | game | all | result screen - player won (all games) | 1.26 s | no | 1.00 | no | 3000 ms | -16.0 M | -6.72 | 1 (approved) |
+| `game_lose` | game | all | result screen - player lost (all games) | 1.15 s | no | 1.00 | no | 3000 ms | -16.0 M | -9.08 | 1 (approved) |
 | `music_menu_loop` | music | menus | home + menus, loop forever | 41.74 s | yes | 0.50 | no | - | -20.0 I | -5.25 | 1 (approved) |
 | `music_ingame_loop` | music | all | during play (all games), loop forever | 64.00 s | yes | 0.40 | no | - | -22.0 I | -11.23 | 2 |
-| `music_victory_sting` | music | all | result screen after a win (after game_win, or instead of it) | 11.50 s | no | 0.70 | no | - | -20.0 I | -4.88 | 2 |
+| `music_victory_sting` | music | all | result screen after a win (after game_win, or instead of it) | 1.61 s | no | 0.70 | no | - | -20.0 I | -4.88 | 2 |
 
 ## Integration notes
 - Ducking: while `game_win`, `game_lose`, `music_victory_sting`, `ch_checkmate` play, duck music by about -8 dB (300 ms in, 800 ms out).
@@ -75,14 +75,20 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 - `ui_timer_low_tick`: play once per second for the last 10 s; it is not a loop.
 - Random pitch ±3 % on `bg_checker_place`, `bg_checker_pickup`, `ch_move`, `ch_piece_pickup` avoids machine-gun repetition.
 
-## Durak (added 24.11.2026, Kenney CC0 - see `LICENSES.md`)
+## Durak (ElevenLabs since 25.12.2026 - see `LICENSES.md`)
 | File | Category | Game | Trigger | Duration | Volume | Overlap | Throttle |
 |---|---|---|---|---|---|---|---|
-| `durak_card_deal` | durak | durak | each card dealt / drawn from the talon | 0.40 s | 0.75 | yes | 45 ms |
-| `durak_card_select` | durak | durak | a hand card lifts (selected) | 0.20 s | 0.55 | no | 40 ms |
-| `durak_card_play` | durak | durak | attack / throw-in / transfer card lands | 0.45 s | 0.85 | yes | 50 ms |
-| `durak_card_beat` | durak | durak | defence card lands on an attack | 0.40 s | 0.85 | yes | 50 ms |
-| `durak_take` | durak | durak | defender gathers the table | 0.60 s | 0.85 | no | 250 ms |
-| `durak_bito` | durak | durak | beaten cards swept to the discard | 0.65 s | 0.80 | no | 250 ms |
-| `durak_trump_reveal` | durak | durak | trump card turns face up at the deal | 0.65 s | 0.85 | no | 500 ms |
+| `durak_card_deal` | durak | durak | each card dealt / drawn from the talon | 0.27 s | 0.75 | yes | 45 ms |
+| `durak_card_select` | durak | durak | a hand card lifts (selected) | 0.15 s | 0.55 | no | 40 ms |
+| `durak_card_play` | durak | durak | attack / throw-in / transfer card lands | 0.26 s | 0.85 | yes | 50 ms |
+| `durak_card_beat` | durak | durak | defence card lands on an attack | 0.26 s | 0.85 | yes | 50 ms |
+| `durak_take` | durak | durak | defender gathers the table | 0.50 s | 0.85 | no | 250 ms |
+| `durak_bito` | durak | durak | beaten cards swept to the discard | 0.39 s | 0.80 | no | 250 ms |
+| `durak_trump_reveal` | durak | durak | trump card turns face up at the deal | 0.43 s | 0.85 | no | 500 ms |
 | `durak_turn_cue` | durak | durak | the player's turn starts after the computer | 0.45 s | 0.50 | no | 400 ms |
+| `durak_transfer` | durak | durak | an attack is passed on | 0.45 s | 0.85 | no | 150 ms |
+| `durak_undo` | durak | durak | a held card is taken back | 0.20 s | 0.70 | no | 100 ms |
+| `durak_safe` | durak | durak | the player runs out of cards and is safe | 0.58 s | 0.80 | no | 800 ms |
+
+## ElevenLabs replacements (25.12.2026)
+The `durak_*`, `ui_button_brass`, `ui_dialog_*`, `ui_toggle_*`, `game_win`, `game_lose` and `music_victory_sting` files are generated sounds, not the syntheses described above; `analysis.json` and the loudness figures do not cover them. The `ui_*`, `game_*` and victory files are shared by every game.

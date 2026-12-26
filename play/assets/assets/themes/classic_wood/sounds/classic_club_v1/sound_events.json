@@ -12,7 +12,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 60,
-   "duration_s": 0.24,
+   "duration_s": 0.17,
    "channels": 1
   },
   "ui_screen_transition": {
@@ -90,7 +90,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 3000,
-   "duration_s": 3.382,
+   "duration_s": 1.264,
    "channels": 2
   },
   "game_lose": {
@@ -103,7 +103,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 3000,
-   "duration_s": 3.286,
+   "duration_s": 1.152,
    "channels": 2
   },
   "ui_error": {
@@ -168,7 +168,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 80,
-   "duration_s": 0.186,
+   "duration_s": 0.2,
    "channels": 1
   },
   "ui_toggle_off": {
@@ -181,7 +181,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 80,
-   "duration_s": 0.374,
+   "duration_s": 0.2,
    "channels": 1
   },
   "ui_dialog_open": {
@@ -194,7 +194,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 300,
-   "duration_s": 0.692,
+   "duration_s": 0.32,
    "channels": 1
   },
   "ui_dialog_close": {
@@ -207,7 +207,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 300,
-   "duration_s": 0.5,
+   "duration_s": 0.26,
    "channels": 1
   },
   "ui_tab_switch": {
@@ -532,7 +532,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 0,
-   "duration_s": 11.5,
+   "duration_s": 1.607,
    "channels": 2
   },
   "bg_dice_roll_cpu": {
@@ -558,7 +558,7 @@
    "loop": false,
    "overlap": true,
    "throttle_ms": 45,
-   "duration_s": 0.4,
+   "duration_s": 0.274,
    "channels": 1
   },
   "durak_card_select": {
@@ -571,7 +571,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 40,
-   "duration_s": 0.197,
+   "duration_s": 0.151,
    "channels": 1
   },
   "durak_card_play": {
@@ -584,7 +584,7 @@
    "loop": false,
    "overlap": true,
    "throttle_ms": 50,
-   "duration_s": 0.45,
+   "duration_s": 0.26,
    "channels": 1
   },
   "durak_card_beat": {
@@ -597,7 +597,7 @@
    "loop": false,
    "overlap": true,
    "throttle_ms": 50,
-   "duration_s": 0.397,
+   "duration_s": 0.26,
    "channels": 1
   },
   "durak_take": {
@@ -610,7 +610,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 250,
-   "duration_s": 0.6,
+   "duration_s": 0.499,
    "channels": 1
   },
   "durak_bito": {
@@ -623,7 +623,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 250,
-   "duration_s": 0.65,
+   "duration_s": 0.39,
    "channels": 1
   },
   "durak_trump_reveal": {
@@ -636,7 +636,7 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 500,
-   "duration_s": 0.65,
+   "duration_s": 0.429,
    "channels": 1
   },
   "durak_turn_cue": {
@@ -649,7 +649,46 @@
    "loop": false,
    "overlap": false,
    "throttle_ms": 400,
-   "duration_s": 0.447,
+   "duration_s": 0.45,
+   "channels": 1
+  },
+  "durak_transfer": {
+   "file": "durak_transfer",
+   "ogg": "ogg/durak_transfer.ogg",
+   "m4a": "m4a/durak_transfer.m4a",
+   "category": "durak",
+   "game": "durak",
+   "volume": 0.85,
+   "loop": false,
+   "overlap": false,
+   "throttle_ms": 150,
+   "duration_s": 0.45,
+   "channels": 1
+  },
+  "durak_undo": {
+   "file": "durak_undo",
+   "ogg": "ogg/durak_undo.ogg",
+   "m4a": "m4a/durak_undo.m4a",
+   "category": "durak",
+   "game": "durak",
+   "volume": 0.7,
+   "loop": false,
+   "overlap": false,
+   "throttle_ms": 100,
+   "duration_s": 0.202,
+   "channels": 1
+  },
+  "durak_safe": {
+   "file": "durak_safe",
+   "ogg": "ogg/durak_safe.ogg",
+   "m4a": "m4a/durak_safe.m4a",
+   "category": "durak",
+   "game": "durak",
+   "volume": 0.8,
+   "loop": false,
+   "overlap": false,
+   "throttle_ms": 800,
+   "duration_s": 0.581,
    "channels": 1
   }
  }

@@ -2,7 +2,7 @@
 
 ## Audio content
 - **All 56 sounds (stage 1: 12 approved, stage 2: 44 new) are original procedural syntheses** created for this project by `src/dsp.py`, `src/sfx.py`, `src/music.py` (stage 1) and `src/sfx2.py`, `src/music2.py` (stage 2), and owned by the project. This covers everything in `samples/` and `final/`. The methods are modal synthesis, filtered noise, additive piano and pad tones, a Karplus-Strong bass, and a synthetic room impulse response.
-- **No recordings or third-party samples are used** (except the 8 `durak_*` Kenney CC0 card sounds listed at the end of this file): no other Kenney, no Freesound, no CC-BY, no CC-BY-NC, no GPL material. No attribution is required.
+- **No recordings or third-party samples are used** (except the 19 ElevenLabs-generated sounds listed at the end of this file): no other Kenney, no Freesound, no CC-BY, no CC-BY-NC, no GPL material. No attribution is required.
 - **The music is original composition:** `music_menu_loop` is an original melody over a common jazz ii-V-I progression; `music_ingame_loop` (60 BPM ambient pad/piano/bass loop) and `music_victory_sting` (Dmaj9 – G/A – Dmaj9 cadence) are original too. Chord progressions are not copyrightable.
 - **CC0 recordings: none used.** The stage-2 brief allowed verified CC0 recordings where synthesis wasn't convincing; it wasn't needed, so there are no third-party URLs, authors or licences to record.
 
@@ -19,22 +19,29 @@
 - **FFmpeg licensing:** FFmpeg is only a converter here. Its GPL/LGPL terms cover the program, not the media files it outputs, and no FFmpeg code is distributed. The OGG/M4A outputs carry no codec licence obligations for the app.
 - **Preview subtitle font:** IBM Plex Sans Hebrew (SIL OFL 1.1), from the system font directory. It is used only in `samples/samples_preview.mp4` and `final/full_preview.mp4`.
 
-## Durak card sounds (added 24.11.2026) - third-party CC0
-The 8 `durak_*` events are **not** synthesised: they are trimmed, mono, peak-normalised (-3 dBFS) edits of recordings from **Casino Audio (1.1) by Kenney Vleugels (www.kenney.nl)**, released under **Creative Commons Zero (CC0 1.0 Universal, public domain)**: http://creativecommons.org/publicdomain/zero/1.0/
+## ElevenLabs sound effects (25.12.2026)
+These 19 events replace the earlier files (procedural syntheses, and the Kenney CC0 card sounds, none of which ship any more) and add `durak_transfer`, `durak_undo` and `durak_safe`. They were generated from text prompts with **ElevenLabs Sound Effects v3** (`eleven_text_to_sound_v3`) on the owner's paid ElevenLabs subscription, whose terms allow commercial use of the output. ElevenCreative flow: `VmMp8akMMlwGSXSg4FtQ`.
 
-Bundled `License.txt` (verbatim excerpt): "License (Creative Commons Zero, CC0) ... You may use these assets in personal and commercial projects. Credit (Kenney or www.kenney.nl) would be nice but is not mandatory." Source page: https://kenney.nl/assets/casino-audio (checked 24.11.2026, "License: Creative Commons CC0"). Download zip SHA-256: `f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18`.
+Pipeline (FFmpeg + NumPy): 40 Hz high-pass, leading-silence trim, length cap with fade-out, peak-normalise to -3 dBFS, OGG Vorbis q6 + AAC-LC 128 kb/s (faststart).
 
-Attribution is not required; we credit Kenney anyway.
-
-| Event | Kenney source file | Edit |
-|---|---|---|
-| `durak_card_deal` | `Audio/card-slide-1.ogg` | first 0.40 s, 80 ms fade-out |
-| `durak_card_select` | `Audio/card-slide-4.ogg` | first 0.20 s |
-| `durak_card_play` | `Audio/card-place-1.ogg` | first 0.45 s |
-| `durak_card_beat` | `Audio/card-place-2.ogg` | first 0.40 s |
-| `durak_take` | `Audio/card-shove-2.ogg` | first 0.60 s |
-| `durak_bito` | `Audio/card-fan-1.ogg` | first 0.65 s |
-| `durak_trump_reveal` | `Audio/card-shove-1.ogg` | first 0.65 s |
-| `durak_turn_cue` | `Audio/cards-pack-take-out-1.ogg` | first 0.45 s |
-
-Pipeline (FFmpeg): leading-silence trim (-55 dB), mono 44.1 kHz, fade-out 80 ms, peak-normalise to -3 dBFS, OGG Vorbis q6 + AAC-LC 128 kb/s (faststart).
+| Event | Length |
+|---|---|
+| `durak_card_deal` | 0.274 s |
+| `durak_card_select` | 0.151 s |
+| `durak_card_play` | 0.26 s |
+| `durak_card_beat` | 0.26 s |
+| `durak_take` | 0.499 s |
+| `durak_bito` | 0.39 s |
+| `durak_trump_reveal` | 0.429 s |
+| `durak_turn_cue` | 0.45 s |
+| `durak_transfer` | 0.45 s |
+| `durak_undo` | 0.202 s |
+| `durak_safe` | 0.581 s |
+| `ui_button_brass` | 0.17 s |
+| `ui_dialog_open` | 0.32 s |
+| `ui_dialog_close` | 0.26 s |
+| `ui_toggle_on` | 0.2 s |
+| `ui_toggle_off` | 0.2 s |
+| `game_win` | 1.264 s |
+| `music_victory_sting` | 1.607 s |
+| `game_lose` | 1.152 s |
