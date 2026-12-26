@@ -557,7 +557,7 @@
    "volume": 0.75,
    "loop": false,
    "overlap": true,
-   "throttle_ms": 45,
+   "throttle_ms": 25,
    "duration_s": 0.274,
    "channels": 1
   },
