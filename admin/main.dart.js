@@ -108127,7 +108127,7 @@ A.arF.prototype={
 $0(){var s,r,q=null,p=this.a,o=p.b,n=o<=12,m=B.agy[n?12-o:o-13]
 o=this.b
 s=6+o+this.c*2*o
-r=n?2264-s:334+s
+r=n?2138.43-s:334+s
 return A.df(q,A.j3("assets/preview/bg_navy/checker_"+(p.a?"gold":"ruby")+".png",q,B.bD,q,q,q,q),158,q,(m.a+m.b)/2-79,q,r-79,158)},
 $S:591}
 A.adK.prototype={
