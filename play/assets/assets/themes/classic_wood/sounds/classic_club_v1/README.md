@@ -92,3 +92,12 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 
 ## ElevenLabs replacements (25.12.2026)
 The `durak_*`, `ui_button_brass`, `ui_dialog_*`, `ui_toggle_*`, `game_win`, `game_lose` and `music_victory_sting` files are generated sounds, not the syntheses described above; `analysis.json` and the loudness figures do not cover them. The `ui_*`, `game_*` and victory files are shared by every game.
+
+## Backgammon and Nardy replacements (29.12.2026)
+The following CC0 recordings are shared by Backgammon and Nardy (see `LICENSES.md`). The original table above does not reflect these replacements.
+
+| Event | Duration |
+|---|---|
+| `bg_checker_place` | 0.28 s |
+| `bg_bear_off` | 0.42 s |
+| `bg_dice_roll` | 0.945 s |
