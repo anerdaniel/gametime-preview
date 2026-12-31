@@ -2,8 +2,8 @@
 
 ## Audio content
 - **All 56 sounds (stage 1: 12 approved, stage 2: 44 new) are original procedural syntheses** created for this project by `src/dsp.py`, `src/sfx.py`, `src/music.py` (stage 1) and `src/sfx2.py`, `src/music2.py` (stage 2), and owned by the project. This covers everything in `samples/` and `final/`. The methods are modal synthesis, filtered noise, additive piano and pad tones, a Karplus-Strong bass, and a synthetic room impulse response.
-- **No recordings or third-party samples are used** (except the 19 ElevenLabs-generated sounds, the Mediterranean marimba lobby music and the three CC0 Freesound recordings listed at the end of this file): no other Kenney, no Freesound, no CC-BY, no CC-BY-NC, no GPL material. No attribution is required.
-- **The music is original composition:** `music_menu_loop` is an original rhythmic Mediterranean marimba melody written for this game (see the end of this file); `music_victory_sting` (Dmaj9 – G/A – Dmaj9 cadence) is original too. Chord progressions are not copyrightable.
+- **No recordings or third-party samples are used** (except the 19 ElevenLabs-generated sounds, the lounge-jazz lobby music and the three CC0 Freesound recordings listed at the end of this file): no other Kenney, no Freesound, no CC-BY, no CC-BY-NC, no GPL material. No attribution is required.
+- **The music is original composition:** `music_menu_loop` is an original lounge-jazz loop written for this game (see the end of this file); `music_victory_sting` (Dmaj9 – G/A – Dmaj9 cadence) is original too. Chord progressions are not copyrightable.
 - **CC0 recordings:** three recordings are listed at the end of this file.
 
 ## Build tools (used at build time only; nothing is linked into or shipped with the app)
@@ -46,8 +46,11 @@ Pipeline (FFmpeg + NumPy): 40 Hz high-pass, leading-silence trim, length cap wit
 | `music_victory_sting` | 1.607 s |
 | `game_lose` | 1.152 s |
 
-## Mediterranean marimba lobby music (29.12.2026)
-`music_menu_loop` (69.82 s seamless loop) replaces the previous acoustic zen lobby music. The melody was written specifically for this game. The instruments were rendered with the **MuseScore_General** soundfont under the **MIT** licence, which allows commercial use.
+## Lounge-jazz lobby music (31.12.2026)
+`music_menu_loop` (57.6 s seamless loop; "Lounge example 3") replaces the previous Mediterranean marimba lobby music, which itself replaced the earlier acoustic zen lobby music. It is an original composition created for GAME TIME, rendered with FluidSynth and the **MuseScore_General_Full.sf2** soundfont under the **MIT** licence, which allows commercial use. No third-party samples outside that soundfont are used; the reverb impulse response was generated algorithmically.
+
+- `m4a/music_menu_loop.m4a` SHA-256: `ae69227a7ee8a7159863d6a73251b959e58d9fde328eff23f9cdbb5c2e287173`
+- `ogg/music_menu_loop.ogg` SHA-256: `b1586ad04ade5ef751f11ef296b60efd8b2dae31a1d09612e003167a9900adeb`
 
 ## Zen in-game music (29.12.2026)
 `music_ingame_loop` (41.74 s loop) reuses the previous acoustic zen lobby music, 2 dB quieter (-22 LUFS I).

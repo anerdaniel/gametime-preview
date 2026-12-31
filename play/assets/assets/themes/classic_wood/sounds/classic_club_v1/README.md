@@ -18,7 +18,7 @@ Rebuild: `cd sound/src && python build_final.py && python preview_full.py && pyt
 - 44.1 kHz. SFX mono; music stereo.
 - SFX: normalized to **-16 LUFS momentary-max** (400 ms BS.1770), true-peak limited to -1.5 dBTP with at most 4 dB gain reduction; after encoding every OGG/M4A is decoded and re-trimmed if its true peak exceeds -1.0 dBTP. Result: every encoded file is <= -1.0 dBTP.
 - Very short transients (< 0.3 s ticks/clicks) can't reach -16 LUFS M without crushing the attack, so they sit at -17.5 to -20.5 LUFS M (list: `analysis.json`, momentary_max_lufs).
-- Music: `music_menu_loop` -20 LUFS I (approved; rhythmic Mediterranean marimba loop, see `LICENSES.md`), **`music_ingame_loop` -22 LUFS I** (calmer acoustic zen loop, 41.74 s, previously used in the lobby, lowered by 2 dB), `music_victory_sting` -20 LUFS I, 11.5 s.
+- Music: `music_menu_loop` -20 LUFS I (approved; lounge-jazz loop, OGG Vorbis q5, see `LICENSES.md`), **`music_ingame_loop` -22 LUFS I** (calmer acoustic zen loop, 41.74 s, previously used in the lobby, lowered by 2 dB), `music_victory_sting` -20 LUFS I, 11.5 s.
 
 ## EVENT MAP
 Volume = suggested player volume (0-1) on top of the master SFX/music sliders. Overlap = may the same sound play over itself (else stop/skip the running instance). Throttle = minimum gap between two triggers of the same event.
@@ -63,7 +63,7 @@ Volume = suggested player volume (0-1) on top of the master SFX/music sliders. O
 | `ch_draw` | chess | chess | draw or stalemate result | 1.79 s | no | 0.90 | no | 2000 ms | -16.0 M | -6.39 | 2 |
 | `game_win` | game | all | result screen - player won (all games) | 1.26 s | no | 1.00 | no | 3000 ms | -16.0 M | -6.72 | 1 (approved) |
 | `game_lose` | game | all | result screen - player lost (all games) | 1.15 s | no | 1.00 | no | 3000 ms | -16.0 M | -9.08 | 1 (approved) |
-| `music_menu_loop` | music | menus | home + menus, loop forever | 69.82 s | yes | 0.50 | no | - | -20.0 I | -5.6 | 1 (approved) |
+| `music_menu_loop` | music | menus | home + menus, loop forever | 57.6 s | yes | 0.50 | no | - | -20.0 I | -5.4 | 1 (approved) |
 | `music_ingame_loop` | music | all | during play (all games), loop forever; only when In-game music is on (default off) | 41.74 s | yes | 0.40 | no | - | -22.0 I | -8.0 | 2 |
 | `music_victory_sting` | music | all | result screen after a win (after game_win, or instead of it) | 1.61 s | no | 0.70 | no | - | -20.0 I | -4.88 | 2 |
 
